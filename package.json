@@ -1,0 +1,25 @@
+{
+  "name": "salon-super-admin",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev -p 3200",
+    "build": "next build",
+    "package": "npm run build && node scripts/package-for-upload.mjs"
+  },
+  "dependencies": {
+    "better-auth": "^1.7.32",
+    "lucide-react": "^1.96.0",
+    "mysql2": "^3.27.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}
